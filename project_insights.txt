@@ -1,0 +1,36 @@
+-------------------------------------------------
+              ESTHERMARIA TOMY 
+-------------------------------------------------
+# NETFLIX CONTENT ANALYSIS — PROJECT INSIGHTS
+
+## Project Overview
+This project analyzes the Netflix Movies and TV Shows dataset using Python, Pandas, and NumPy. It explores content distribution, release trends, countries, genres, ratings, and other useful information.
+
+## Key Insights
+
+1. **Movies vs TV Shows**  
+   Netflix has 6,131 Movies and 2,666 TV Shows in the cleaned dataset. Movies make up the larger portion of the content.
+
+2. **Content Addition Trend**  
+   Netflix added the highest number of titles in 2019, with 2,016 titles. Content additions increased significantly between 2015 and 2019.
+
+3. **Top Content-Producing Countries**  
+   The United States leads with 3,683 country contributions, followed by India with 1,046 and the United Kingdom with 803.
+
+4. **Popular Genres**  
+   International Movies, Dramas, and Comedies are among the most frequently listed genres.
+
+5. **Content Ratings**  
+   TV-MA and TV-14 are the most common content ratings in the dataset.
+
+6. **Release Year Analysis**  
+   The oldest title in the dataset was released in 1925, while the newest was released in 2021.
+
+7. **International Content**  
+   Netflix contains content from 127 unique countries, showing its wide international content variety.
+
+## Conclusion
+
+This project helped me understand how data can be cleaned, organized, analyzed, and interpreted using Python. I learned to work with Pandas for data manipulation, NumPy for statistical calculations, and Python functions and conditional statements to create an interactive menu-driven program.
+
+The project improved my understanding of data analysis and showed how meaningful insights can be extracted from a dataset.
